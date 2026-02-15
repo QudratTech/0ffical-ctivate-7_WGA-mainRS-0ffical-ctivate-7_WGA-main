@@ -1,0 +1,20 @@
+ÿþ
+cls
+@echo off
+call info.dll reginfo.dll
+cls
+if not exist info.dll (
+Title Error!! **Installation file not found**
+echo Please extract the downloaded file, then run the installation file again!!
+echo ___________________________________________________________________
+echo Video: https://www.youtube.com/results?search_query=unzip+files
+pause
+)
+if not exist reginfo.dll (
+cls
+Title Error!! **Installation file not found**
+echo Please extract the downloaded file, then run the installation file again!!
+echo ___________________________________________________________________
+echo Video: https://www.youtube.com/results?search_query=unzip+files
+pause
+)
